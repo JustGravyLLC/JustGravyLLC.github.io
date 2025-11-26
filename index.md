@@ -51,7 +51,7 @@ title: Just Gravy
   <h3>Link Info</h3>
   <p><strong>Blue Sky</strong> — Major announcements for my games/life and a platform for me to upvote other people's stuff.</p>
 
-  <p><strong>Substack</strong> — Newsletters and mailing list.</p>
+  <p><strong>Substack</strong> — Newsletters and mailing list. No account required but people can subscribe at the link.</p>
 
   <p><strong>COMPILE: Central</strong> — Discord server I run for all things Compile: news, card sets, discussion, events, and more.</p>
 
