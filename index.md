@@ -69,12 +69,6 @@ title: Just Gravy
 
   <p>Just Gravy LLC is owned and operated by Michael Yang (the “I” above).</p>
 
-</div>
-
----
-
-<div class="section">
   <a href="https://www.intellequityip.com/">
-    Legal representation by INTELLEQUITY Legal Services
-  </a>
+    Legal representation by INTELLEQUITY Legal Services</a>
 </div>
