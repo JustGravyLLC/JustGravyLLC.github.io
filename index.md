@@ -17,6 +17,11 @@ title: Just Gravy
     Invite to the Compile Discord — COMPILE: Central
   </a>
 
+  <a href="https://forms.gle/NSMqMLuXB4UPzQ6F9">
+    <img src="/assets/img/playtest.png" alt="Playtest icon">
+    Playtest Application (for physical and digital Compile)
+  </a>
+
   <a href="https://bsky.app/profile/justgravyllc.com">
     <img src="/assets/img/bluesky.png" alt="Blue Sky icon">
     Blue Sky
@@ -27,11 +32,6 @@ title: Just Gravy
     Substack
   </a>
 
-  <a href="https://www.jeuxsynapsesgames.com/collections/shop-all?&sort_by=manual&filter.p.m.custom.product_line=Compile">
-    <img src="/assets/img/shop.png" alt="Store icon">
-    Shop Compile Products (US)
-  </a>
-
   <a href="https://boardgamegeek.com/profile/JustGravy">
     <img src="/assets/img/bgg.png" alt="BGG icon">
     Michael Yang's BGG Account
@@ -40,6 +40,11 @@ title: Just Gravy
   <a href="https://boardgamegeek.com/boardgame/406652/compile-main-1">
     <img src="/assets/img/compile.png" alt="Compile box art">
     Compile: Main 1 BGG Page
+  </a>
+
+  <a href="https://www.jeuxsynapsesgames.com/collections/shop-all?&sort_by=manual&filter.p.m.custom.product_line=Compile">
+    <img src="/assets/img/shop.png" alt="Store icon">
+    Shop Compile Products (US)
   </a>
 
   </div>
