@@ -17,6 +17,11 @@ title: Just Gravy
     Invite to the Compile Discord — COMPILE: Central
   </a>
 
+  <a href="https://store.steampowered.com/app/5593840/Compile_Digital/">
+    <img src="/assets/img/digital%20square.png" alt="Compile: Digital logo">
+    Compile: Digital Steam Page
+  </a>
+
   <a href="https://forms.gle/NSMqMLuXB4UPzQ6F9">
     <img src="/assets/img/playtest.png" alt="Playtest icon">
     Playtest Application (for physical and digital Compile)
